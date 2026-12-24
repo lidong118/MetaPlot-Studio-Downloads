@@ -1,12 +1,12 @@
 # MetaPlot Studio
 
-MetaPlot Studio 是面向科研绘图、表格制作与 Meta 分析教学的 Windows 桌面工作台。
+MetaPlot Studio 是面向科研绘图、表格制作、套件组合、Skills、教程和 Codex 对话的 Windows 桌面工作台。
 
-**安装程序可公开下载。首次使用需要发布者为当前设备签发授权。** 如果尚未取得授权，请先联系向你分享本页面的人。
+**安装程序公开下载，首次使用仍需要发布者为当前设备签发授权。** 如果尚未取得授权，请先联系向你分享本页面的人。
 
 ## 下载
 
-[下载 MetaPlot Studio 0.2.6 · Windows x64 安装程序](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/download/v0.2.6/MetaPlot-Studio-0.2.6-x64-Setup.exe)　·　[查看发布说明](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/latest)
+[下载 MetaPlot Studio 0.2.7 · Windows x64 安装程序](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/download/v0.2.7/MetaPlot-Studio-0.2.7-x64-Setup.exe)　·　[查看 0.2.7 发布说明](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/tag/v0.2.7)
 
 安装包约 2.09 GB，请预留至少 10 GB 可用空间。请选择文件名以 `Setup.exe` 结尾的安装程序。GitHub 自动生成的 Source code 压缩包仅包含下载说明。
 
@@ -20,14 +20,22 @@ MetaPlot Studio 是面向科研绘图、表格制作与 Meta 分析教学的 Win
 
 激活后可离线打开工作台。使用 Codex 对话时需自行登录并连接网络。
 
+## 客户端更新
+
+0.2.7 已内置本公开下载仓库的软件更新地址。客户端启动时和运行期间每五分钟检查一次，发现新版后显示提醒。点击下载后，客户端优先使用 NSIS blockmap 差分下载。缓存缺失或差分校验失败时会自动回退完整安装。下载完成后点击 **重启并更新**。
+
+已经授权的用户更新时沿用本机授权、项目、对话、教程和个人数据，不需要重新授权。0.2.6 用户需要先手动安装一次 0.2.7，之后可在客户端内更新后续版本。
+
 ## 核对下载文件
 
 当前安装程序未使用 Windows 代码签名证书。可在安装程序所在文件夹打开 PowerShell，运行下方命令，比对输出与本版 SHA-256 值。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\MetaPlot-Studio-0.2.6-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\MetaPlot-Studio-0.2.7-x64-Setup.exe'
 ```
 
 ```text
-7264abc46329492d5ac7ccb965f034fd14a7b7e16911fdb3f0310437b80a7cc4
+46602ea9dfa14ff991aaeec9773563c577570004a1c09025bf48f12a0825d252
 ```
+
+请勿把设备授权文件、发布者密钥或个人研究资料上传到公开仓库。
