@@ -6,7 +6,7 @@ MetaPlot Studio 是面向科研绘图、表格制作、套件组合、Skills、�
 
 ## 下载
 
-[下载 MetaPlot Studio 0.2.7 · Windows x64 安装程序](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/download/v0.2.7/MetaPlot-Studio-0.2.7-x64-Setup.exe)　·　[查看 0.2.7 发布说明](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/tag/v0.2.7)
+[下载 MetaPlot Studio 0.2.8 · Windows x64 安装程序](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/download/v0.2.8/MetaPlot-Studio-0.2.8-x64-Setup.exe)　·　[查看 0.2.8 发布说明](https://github.com/lidong118/MetaPlot-Studio-Downloads/releases/tag/v0.2.8)
 
 安装包约 2.09 GB，请预留至少 10 GB 可用空间。请选择文件名以 `Setup.exe` 结尾的安装程序。GitHub 自动生成的 Source code 压缩包仅包含下载说明。
 
@@ -22,7 +22,7 @@ MetaPlot Studio 是面向科研绘图、表格制作、套件组合、Skills、�
 
 ## 客户端更新
 
-0.2.7 已内置本公开下载仓库的软件更新地址。客户端启动时和运行期间每五分钟检查一次，发现新版后显示提醒。点击下载后，客户端优先使用 NSIS blockmap 差分下载。缓存缺失或差分校验失败时会自动回退完整安装。下载完成后点击 **重启并更新**。
+0.2.8 已内置本公开下载仓库的软件更新地址。客户端启动时和运行期间每五分钟检查一次，发现新版后显示提醒。点击下载后，客户端优先使用 NSIS blockmap 差分下载。缓存缺失或差分校验失败时会自动回退完整安装。下载完成后点击 **重启并更新**。
 
 已经授权的用户更新时沿用本机授权、项目、对话、教程和个人数据，不需要重新授权。0.2.6 用户需要先手动安装一次 0.2.7，之后可在客户端内更新后续版本。
 
@@ -31,11 +31,11 @@ MetaPlot Studio 是面向科研绘图、表格制作、套件组合、Skills、�
 当前安装程序未使用 Windows 代码签名证书。可在安装程序所在文件夹打开 PowerShell，运行下方命令，比对输出与本版 SHA-256 值。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\MetaPlot-Studio-0.2.7-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\\MetaPlot-Studio-0.2.8-x64-Setup.exe'
 ```
 
 ```text
-46602ea9dfa14ff991aaeec9773563c577570004a1c09025bf48f12a0825d252
+489677073bad1f04dfe74ec57135c55cdee62de3ae52f228c3ee262f9789c61a
 ```
 
-请勿把设备授权文件、发布者密钥或个人研究资料上传到公开仓库。
+请勿把设备授权文件、发布者密钥或个人研究资料上传到公开仓库
